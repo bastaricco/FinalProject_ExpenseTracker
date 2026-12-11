@@ -1,0 +1,83 @@
+{
+  "expenses": [
+    {
+      "date": "2026-01-01",
+      "description": "Rent",
+      "amount_cents": 120000,
+      "frequency": "Monthly"
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Rent",
+      "amount_cents": 120000,
+      "frequency": "Monthly"
+    },
+    {
+      "date": "2026-03-01",
+      "description": "Rent",
+      "amount_cents": 120000,
+      "frequency": "Monthly"
+    },
+    {
+      "date": "2026-04-01",
+      "description": "Rent",
+      "amount_cents": 120000,
+      "frequency": "Monthly"
+    },
+    {
+      "date": "2026-05-01",
+      "description": "Rent",
+      "amount_cents": 120000,
+      "frequency": "Monthly"
+    },
+    {
+      "date": "2026-06-01",
+      "description": "Rent",
+      "amount_cents": 120000,
+      "frequency": "Monthly"
+    },
+    {
+      "date": "2026-07-01",
+      "description": "Rent",
+      "amount_cents": 120000,
+      "frequency": "Monthly"
+    },
+    {
+      "date": "2026-08-01",
+      "description": "Rent",
+      "amount_cents": 120000,
+      "frequency": "Monthly"
+    },
+    {
+      "date": "2026-09-01",
+      "description": "Rent",
+      "amount_cents": 120000,
+      "frequency": "Monthly"
+    },
+    {
+      "date": "2026-10-01",
+      "description": "Rent",
+      "amount_cents": 120000,
+      "frequency": "Monthly"
+    },
+    {
+      "date": "2026-11-01",
+      "description": "Rent",
+      "amount_cents": 120000,
+      "frequency": "Monthly"
+    },
+    {
+      "date": "2026-12-01",
+      "description": "Rent",
+      "amount_cents": 120000,
+      "frequency": "Monthly"
+    },
+    {
+      "date": "2026-12-11",
+      "description": "Rent",
+      "amount_cents": 55000,
+      "frequency": "One-time"
+    }
+  ],
+  "budget_cents": 200000
+}
