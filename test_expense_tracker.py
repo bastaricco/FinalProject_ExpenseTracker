@@ -1,4 +1,6 @@
 import json
+import subprocess
+import sys
 import tempfile
 import unittest
 from datetime import date
@@ -9,6 +11,20 @@ import expense_tracker
 
 
 class ExpenseTrackerTests(unittest.TestCase):
+    def test_main_py_starts_the_tracker(self):
+        project_directory = Path(__file__).parent
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            result = subprocess.run(
+                [sys.executable, str(project_directory / "main.py")],
+                input="5\n",
+                text=True,
+                capture_output=True,
+                cwd=temporary_directory,
+                check=True,
+            )
+        self.assertIn("Expense Tracker", result.stdout)
+        self.assertIn("Goodbye!", result.stdout)
+
     def test_parse_amount_validates_and_converts_to_cents(self):
         self.assertEqual(expense_tracker.parse_amount("12.34"), 1234)
         with self.assertRaises(ValueError):

@@ -13,7 +13,7 @@
 Use Python 3 to start the interactive tracker:
 
 ```sh
-python3 expense_tracker.py
+python main.py
 ```
 
 The program creates `expenses.json` in the current directory when data is first saved. It includes sample-free data: add your own expenses and set a monthly budget from the menu.
